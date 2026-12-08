@@ -72,14 +72,6 @@
 waivers:
   - klass: length-limit
     registry: acsi-agentskills
-    path: plugins/acsi-coding-anywhere/skills/ci-job-performance/SKILL.md
-    reason: >-
-      Eval-protected (_agent-guidance ADR 0034): its description is over the
-      400-character listing cap, but a wording edit would reset its eval evidence,
-      so the trim goes through skills-evals' eval-backed improve lane instead.
-    issue: https://github.com/Adam-S-Daniel/skills-evals/issues/668
-  - klass: length-limit
-    registry: acsi-agentskills
     path: plugins/acsi-coding-anywhere/skills/disarm-inherited-reach/SKILL.md
     reason: >-
       Eval-protected (_agent-guidance ADR 0034): its description is over the
@@ -89,22 +81,6 @@ waivers:
   - klass: length-limit
     registry: acsi-agentskills
     path: plugins/acsi-coding-anywhere/skills/github-actions-repo-settings/SKILL.md
-    reason: >-
-      Eval-protected (_agent-guidance ADR 0034): its description is over the
-      400-character listing cap, but a wording edit would reset its eval evidence,
-      so the trim goes through skills-evals' eval-backed improve lane instead.
-    issue: https://github.com/Adam-S-Daniel/skills-evals/issues/668
-  - klass: length-limit
-    registry: acsi-agentskills
-    path: plugins/acsi-coding-anywhere/skills/red-ci-example-site-a-ai/SKILL.md
-    reason: >-
-      Eval-protected (_agent-guidance ADR 0034): its description is over the
-      400-character listing cap, but a wording edit would reset its eval evidence,
-      so the trim goes through skills-evals' eval-backed improve lane instead.
-    issue: https://github.com/Adam-S-Daniel/skills-evals/issues/668
-  - klass: length-limit
-    registry: acsi-agentskills
-    path: plugins/acsi-non-coding-local/skills/rename-pdfs/SKILL.md
     reason: >-
       Eval-protected (_agent-guidance ADR 0034): its description is over the
       400-character listing cap, but a wording edit would reset its eval evidence,
